@@ -6,5 +6,5 @@
    2. [ЦИНИК](https://github.com/Gibus42/P-Numbra/wiki/ЦИНИК)
    3. [ГРИБОК](https://github.com/Gibus42/P-Numbra/wiki/ГРИБОК)
    4. [ОКО](https://github.com/Gibus42/P-Numbra/wiki/ОКО)
-2. Город
-3. Лес
+2. [Город](https://github.com/Gibus42/P-Numbra/wiki/Город)
+3. [Лес](https://github.com/Gibus42/P-Numbra/wiki/Лес)
