@@ -1,0 +1,1 @@
+[Лабы](https://github.com/Gibus42/P-Numbra/wiki/Лабы)
