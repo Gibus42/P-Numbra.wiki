@@ -8,3 +8,4 @@
    4. [ОКО](https://github.com/Gibus42/P-Numbra/wiki/ОКО)
 2. [Город](https://github.com/Gibus42/P-Numbra/wiki/Город)
 3. [Лес](https://github.com/Gibus42/P-Numbra/wiki/Лес)
+4. [Персонажи](https://github.com/Gibus42/P-Numbra/wiki/Персонажи)
