@@ -10,4 +10,4 @@
 2. [Город](https://github.com/Gibus42/P-Numbra/wiki/Город) (50%)
 3. [Лес](https://github.com/Gibus42/P-Numbra/wiki/Лес) (*пх)
 4. [СУБАУ](https://github.com/Gibus42/P-Numbra/wiki/СУБАУ) (*пх)
-5. [Персонажи](https://github.com/Gibus42/P-Numbra/wiki/Персонажи) (многа писать но уже есть штуки)
+5. [Персонажи](https://github.com/Gibus42/P-Numbra/wiki/Персонажи) (по большей части всё)
